@@ -1,0 +1,13 @@
+# lukasf27 local ignores (a755f1)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+coverage.xml
+*.log
+.ruff_cache/
